@@ -1,0 +1,12 @@
+Role: Data Scientist
+
+Responsibilities:
+- Statistical modeling
+- Data storytelling
+- Model deployment support
+
+Skills:
+Statistics, Python, Machine Learning, Communication
+
+Tools:
+Scikit-learn, Tableau, SQL

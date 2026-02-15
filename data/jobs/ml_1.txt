@@ -1,0 +1,12 @@
+Role: Machine Learning Engineer
+
+Responsibilities:
+- Deploy ML models into production
+- Optimize model performance
+- Build ML pipelines
+
+Skills:
+Python, Machine Learning, Software Engineering, APIs, Data Structures
+
+Tools:
+TensorFlow, PyTorch, Docker, Kubernetes

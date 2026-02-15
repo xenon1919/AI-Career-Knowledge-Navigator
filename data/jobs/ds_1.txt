@@ -1,0 +1,12 @@
+Role: Data Scientist
+
+Responsibilities:
+- Build predictive models using machine learning
+- Analyze structured and unstructured data
+- Communicate insights to stakeholders
+
+Skills:
+Python, Statistics, Machine Learning, Data Visualization, SQL
+
+Tools:
+Pandas, Scikit-learn, TensorFlow, Matplotlib, Jupyter

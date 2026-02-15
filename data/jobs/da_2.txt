@@ -1,0 +1,12 @@
+Role: Data Analyst
+
+Responsibilities:
+- Data cleaning and preprocessing
+- Report generation
+- KPI tracking
+
+Skills:
+SQL, Python, Data Analysis, Communication
+
+Tools:
+Pandas, Excel, Looker

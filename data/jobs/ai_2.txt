@@ -1,0 +1,12 @@
+Role: AI Engineer
+
+Responsibilities:
+- Develop conversational AI systems
+- Train and fine-tune models
+- Work on computer vision problems
+
+Skills:
+Python, Computer Vision, NLP, Deep Learning
+
+Tools:
+OpenCV, PyTorch, TensorFlow, LlamaIndex

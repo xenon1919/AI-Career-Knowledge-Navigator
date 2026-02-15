@@ -1,0 +1,11 @@
+file,role,extracted_terms
+ai_1.txt,AI Engineer,"['HuggingFace', 'R', 'Deep Learning', 'LangChain', 'Transformers', 'Python', 'Machine Learning', 'NLP']"
+ai_2.txt,AI Engineer,"['Computer Vision', 'TensorFlow', 'OpenCV', 'R', 'PyTorch', 'Deep Learning', 'Python', 'NLP']"
+ai_3.txt,AI Engineer,"['HuggingFace', 'Ray', 'R', 'Python', 'NetworkX', 'Neo4j']"
+da_1.txt,Data Analyst,"['Tableau', 'R', 'Power BI', 'Statistics', 'SQL', 'Excel']"
+da_2.txt,Data Analyst,"['Data Analysis', 'Pandas', 'R', 'SQL', 'Python', 'Excel']"
+ds_1.txt,Data Scientist,"['Scikit-learn', 'Matplotlib', 'Pandas', 'R', 'SQL', 'Statistics', 'Python', 'Machine Learning', 'TensorFlow']"
+ds_2.txt,Data Scientist,"['NumPy', 'MLflow', 'R', 'PyTorch', 'Seaborn', 'Deep Learning', 'Python']"
+ds_3.txt,Data Scientist,"['Scikit-learn', 'Tableau', 'R', 'SQL', 'Statistics', 'Python', 'Machine Learning']"
+ml_1.txt,Machine Learning Engineer,"['R', 'PyTorch', 'Python', 'Kubernetes', 'Machine Learning', 'TensorFlow', 'Docker']"
+ml_2.txt,Machine Learning Engineer,"['Spark', 'Airflow', 'Kafka', 'R', 'Deep Learning', 'Python', 'Machine Learning', 'AWS']"

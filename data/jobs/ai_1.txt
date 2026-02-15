@@ -1,0 +1,12 @@
+Role: AI Engineer
+
+Responsibilities:
+- Build AI applications
+- Integrate LLMs into systems
+- Develop intelligent automation solutions
+
+Skills:
+Python, Deep Learning, NLP, Machine Learning
+
+Tools:
+Transformers, OpenAI API, LangChain, HuggingFace

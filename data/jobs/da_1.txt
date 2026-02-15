@@ -1,0 +1,12 @@
+Role: Data Analyst
+
+Responsibilities:
+- Analyze datasets to identify trends
+- Create dashboards and reports
+- Work with business teams
+
+Skills:
+SQL, Excel, Data Visualization, Statistics
+
+Tools:
+Power BI, Tableau, Google Sheets

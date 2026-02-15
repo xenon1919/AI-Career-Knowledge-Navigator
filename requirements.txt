@@ -1,0 +1,6 @@
+streamlit
+neo4j
+langchain-groq
+python-dotenv
+pandas
+spacy

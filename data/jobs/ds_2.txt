@@ -1,0 +1,12 @@
+Role: Data Scientist
+
+Responsibilities:
+- Feature engineering
+- Model evaluation and deployment
+- Experiment design and A/B testing
+
+Skills:
+Python, R, Probability, Deep Learning, Data Wrangling
+
+Tools:
+PyTorch, NumPy, Seaborn, MLflow

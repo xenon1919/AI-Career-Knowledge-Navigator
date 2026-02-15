@@ -1,0 +1,12 @@
+Role: Machine Learning Engineer
+
+Responsibilities:
+- Design scalable ML systems
+- Work with large datasets
+- Monitor model performance
+
+Skills:
+Python, Deep Learning, Distributed Systems, Cloud Computing
+
+Tools:
+AWS, Spark, Kafka, Airflow

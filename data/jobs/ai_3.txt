@@ -1,0 +1,12 @@
+Role: AI Engineer
+
+Responsibilities:
+- Build recommendation engines
+- Implement knowledge-based systems
+- Research emerging AI techniques
+
+Skills:
+Python, Graph Learning, Reinforcement Learning
+
+Tools:
+Neo4j, NetworkX, HuggingFace, Ray
